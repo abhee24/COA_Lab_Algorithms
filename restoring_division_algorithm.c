@@ -17,7 +17,6 @@ void binary(int n, int arr[])
 void display()
 {
     int i;
-
     for(i = SIZE - 1; i >= 0; i--)
         printf("%d", A[i]);
 
